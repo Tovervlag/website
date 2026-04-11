@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="space-y-8">
+    <header>
+        <h1 class="text-3xl font-bold tracking-tighter">Blog Categories</h1>
+    </header>
+    
+    <ul class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        {% for cat in categories %}
+            <li>
+                <a href="{{ cat.url }}" class="block p-4 rounded bg-gray-900 border border-gray-800 hover:border-gray-600 transition-all">
+                    <span class="text-lg font-medium">{{ cat.name }}</span>
+                    <span class="ml-2 text-sm text-gray-500">({{ cat.urls|length }} posts)</span>
+                </a>
+            </li>
+        {% endfor %}
+    </ul>
+</div>
+{% endblock %}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Site - Rene</title><link>http://localhost:8000/</link><description/><atom:link href="http://localhost:8000/feeds/rene.rss.xml" rel="self"/><lastBuildDate>Sun, 12 Apr 2026 00:00:00 +0000</lastBuildDate><item><title>Thoughts on Minimalism</title><link>http://localhost:8000/thoughts-on-minimalism.html</link><description>&lt;h1&gt;Less is More&lt;/h1&gt;
+&lt;p&gt;Minimalism isn't just about having fewer things; it's about making room for what truly matters.&lt;/p&gt;
+&lt;p&gt;In my website design, I chose a dark theme with subtle stars to reflect the vastness and simplicity of space.&lt;/p&gt;</description><dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Rene</dc:creator><pubDate>Sun, 12 Apr 2026 00:00:00 +0000</pubDate><guid>tag:localhost,2026-04-12:/thoughts-on-minimalism.html</guid><category>Life</category></item><item><title>First Post</title><link>http://localhost:8000/first-post.html</link><description>&lt;h1&gt;Welcome to my blog&lt;/h1&gt;
+&lt;p&gt;This is my first post written in Markdown. Pelican makes it easy to generate a static site from these files.&lt;/p&gt;
+&lt;h2&gt;Why Static?&lt;/h2&gt;
+&lt;p&gt;Static sites are fast, secure, and can be hosted for free.&lt;/p&gt;</description><dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Rene</dc:creator><pubDate>Sat, 11 Apr 2026 00:00:00 +0000</pubDate><guid>tag:localhost,2026-04-11:/first-post.html</guid><category>Coding</category></item></channel></rss>

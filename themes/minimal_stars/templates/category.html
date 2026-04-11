@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="space-y-8">
+    <header>
+        <h1 class="text-3xl font-bold tracking-tighter">Category: {{ category }}</h1>
+    </header>
+    
+    <ul class="space-y-4">
+        {% for article in articles %}
+            <li class="flex justify-between items-baseline">
+                <a href="{{ article.url }}" class="text-lg">{{ article.title }}</a>
+                <span class="text-xs text-gray-600">{{ article.date }}</span>
+            </li>
+        {% endfor %}
+    </ul>
+</div>
+{% endblock %}

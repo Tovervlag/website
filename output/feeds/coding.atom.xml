@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>reneheijnen.nl - Coding</title><link href="http://localhost:8000/" rel="alternate"/><link href="http://localhost:8000/feeds/coding.atom.xml" rel="self"/><id>http://localhost:8000/</id><updated>2026-04-11T00:00:00+00:00</updated><entry><title>First Post</title><link href="http://localhost:8000/blog/first-post.html" rel="alternate"/><published>2026-04-11T00:00:00+00:00</published><updated>2026-04-11T00:00:00+00:00</updated><author><name>Rene Heijnen</name></author><id>tag:localhost,2026-04-11:/blog/first-post.html</id><content type="html">&lt;h1&gt;Welcome to my blog&lt;/h1&gt;
+&lt;p&gt;This is my first post written in Markdown. Pelican makes it easy to generate a static site from these files.&lt;/p&gt;
+&lt;h2&gt;Why Static?&lt;/h2&gt;
+&lt;p&gt;Static sites are fast, secure, and can be hosted for free.&lt;/p&gt;</content><category term="Coding"/></entry></feed>

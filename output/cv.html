@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>reneheijnen.nl</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background-color: #0a0a0a;
+            color: #e5e7eb;
+            margin: 0;
+            overflow-x: hidden;
+        }
+        canvas#starfield {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            pointer-events: none;
+        }
+        .content-wrapper {
+            position: relative;
+            z-index: 1;
+        }
+        a {
+            color: #9ca3af;
+            transition: color 0.2s;
+        }
+        a:hover {
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <canvas id="starfield"></canvas>
+    <div class="content-wrapper min-h-screen flex flex-col">
+        <header class="p-6 max-w-3xl mx-auto w-full flex justify-between items-center">
+            <a href="/" class="text-xl font-bold tracking-tighter">reneheijnen.nl</a>
+            <nav class="space-x-4 text-sm font-medium">
+                    <a href="/">Home</a>
+                    <a href="/categories.html">Blogs</a>
+                    <a href="/cv.html">CV</a>
+                    <a href="/interests.html">Interests</a>
+            </nav>
+        </header>
+        
+        <main class="flex-grow p-6 max-w-3xl mx-auto w-full">
+<article class="space-y-6">
+    <h1 class="text-4xl font-bold tracking-tighter">CV</h1>
+    <div class="prose prose-invert max-w-none leading-relaxed text-gray-300">
+        <h1>Curriculum Vitae</h1>
+<h2>Education</h2>
+<ul>
+<li>Degree in Computer Science</li>
+<li>Self-taught software engineer</li>
+</ul>
+<h2>Experience</h2>
+<ul>
+<li>Built various Python applications</li>
+<li>Expert in minimalism and static site generation</li>
+</ul>
+<h2>Skills</h2>
+<ul>
+<li>Python, Flask, Django</li>
+<li>Tailwind CSS, JavaScript</li>
+<li>Markdown</li>
+</ul>
+    </div>
+</article>
+        </main>
+
+        <footer class="p-6 max-w-3xl mx-auto w-full text-center text-xs text-gray-500">
+            &copy; 2026 Rene Heijnen
+        </footer>
+    </div>
+    <script src="http://localhost:8000/theme/js/stars.js"></script>
+</body>
+</html>

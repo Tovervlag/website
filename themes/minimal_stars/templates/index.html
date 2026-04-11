@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="space-y-8">
+    <section>
+        <h1 class="text-4xl font-bold tracking-tighter mb-4">Hello.</h1>
+        <p class="text-gray-400 leading-relaxed">
+            Welcome to my personal space. I'm interested in software engineering, exploration, and minimalism.
+        </p>
+    </section>
+
+    <section>
+        <h2 class="text-xl font-semibold mb-4">Latest Posts</h2>
+        <ul class="space-y-4">
+            {% for article in articles %}
+                <li class="flex justify-between items-baseline">
+                    <a href="{{ article.url }}" class="text-lg">{{ article.title }}</a>
+                    <span class="text-xs text-gray-600">{{ article.date }}</span>
+                </li>
+            {% endfor %}
+        </ul>
+    </section>
+</div>
+{% endblock %}
